@@ -1,3 +1,5 @@
+![Asagi Mutsuki (Dress) wallpaper preview](assets/loading.jpg)
+
 # Asagi Mutsuki (Dress)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
